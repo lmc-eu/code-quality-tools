@@ -12,10 +12,10 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@v7.0.1
 
       - name: Setup Node and Install Dependencies
-        uses: ./.github/actions/setup-install
+        uses: $/.github/actions/setup-install
 
       - name: Commitlint
         run: npx commitlint --color --verbose --from $(git merge-base origin/main HEAD)
