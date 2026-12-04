@@ -12,3 +12,16 @@ jobs:
 
       - name: Block Fixup Commit Merge
         uses: 13rac1/block-fixup-merge-action@v2.0.0
+
+  verify-lockfile:
+    name: 🔒 Actions Lockfile
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify Workflow Lockfile
+        uses: github/gh-actions-lock@verify/v0.5.1
