@@ -13,6 +13,7 @@ workflows:
     '.github/workflows/git.yaml':
         - '13rac1/block-fixup-merge-action@v2.0.0'
         - 'actions/checkout@v7.0.1'
+        - 'github/gh-actions-lock@verify/v0.5.1'
     '.github/workflows/pr-meta.yaml':
         - 'samspills/assign-pr-to-author@v1.0.1'
         - 'timonvs/pr-labeler-action@v5.0.0'
@@ -41,6 +42,11 @@ dependencies:
         commit: 'sha1-820762786026740c76f36085b0efc47a31fe5020'
         owner_id: 44036562
         repo_id: 189476904
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'samspills/assign-pr-to-author@v1.0.1':
         ref: 'v1.0.1'
         commit: 'sha1-223a87a821f7e7447cfb5221bc53ceeb633341c2'
