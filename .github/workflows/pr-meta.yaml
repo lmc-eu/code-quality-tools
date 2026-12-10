@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Assign to author
-        uses: samspills/assign-pr-to-author@v1.0.1
+        uses: samspills/assign-pr-to-author@v1.0.2
         with:
           repo-token: '${{ secrets.GITHUB_TOKEN }}'
 
