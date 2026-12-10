@@ -15,7 +15,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'github/gh-actions-lock@verify/v0.5.1'
     '.github/workflows/pr-meta.yaml':
-        - 'samspills/assign-pr-to-author@v1.0.1'
+        - 'samspills/assign-pr-to-author@v1.0.2'
         - 'timonvs/pr-labeler-action@v5.0.0'
     '.github/workflows/test.yaml':
         - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
@@ -47,9 +47,9 @@ dependencies:
         commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
         owner_id: 9919
         repo_id: 1217640442
-    'samspills/assign-pr-to-author@v1.0.1':
-        ref: 'v1.0.1'
-        commit: 'sha1-223a87a821f7e7447cfb5221bc53ceeb633341c2'
+    'samspills/assign-pr-to-author@v1.0.2':
+        ref: 'v1.0.2'
+        commit: 'sha1-b313feb250ff414d3aff26525b986f080ee7bd7a'
         owner_id: 4977741
         repo_id: 203667266
     'timonvs/pr-labeler-action@v5.0.0':
